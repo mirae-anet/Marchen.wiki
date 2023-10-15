@@ -4,7 +4,7 @@
 플레이어 | 100 |  
 Hammer |   | 25
 HandGun |   | 10
-Tracker |   | 100
+Staff |   | 100
 white, brown rat | 100 | 15
 conflict rat | 100 | 15
 Card Heart | 100 | 20
