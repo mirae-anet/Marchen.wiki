@@ -9,7 +9,7 @@ white, brown rat | 100 | 15
 conflict rat | 100 | 15
 Card Heart | 100 | 20
 Card Diamond | 100 | 10
-Heart Queen | 1000 * 플레이어 수 |  
+Heart Queen | 1000 * 인당 |  
 HQ-Area |   | 30
 HQ-Straight |   | 30
 HQ-Guided |   | 10
