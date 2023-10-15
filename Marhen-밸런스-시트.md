@@ -9,9 +9,9 @@ white, brown rat | 100 | 15
 conflict rat | 100 | 15
 Card Heart | 100 | 20
 Card Diamond | 100 | 10
-Heart Queen | 1000 |  
+Heart Queen | 1000 * 플레이어 수 |  
 HQ-Area |   | 30
 HQ-Straight |   | 30
 HQ-Guided |   | 10
 
-최종 수정 날짜 : 23년 8월 17일 김의근
+최종 수정 날짜 : 23년 10월 15일 박준현
